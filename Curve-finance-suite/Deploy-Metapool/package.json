@@ -19,9 +19,9 @@
     "test": "jest"
   },
   "dependencies": {
-    "ethers": "^5.5.2",
+    "ethers": "^5.8.0",
     "forta-agent": "^0.0.32",
-    "forta-agent-tools": "^1.0.31"
+    "forta-agent-tools": "^3.2.12"
   },
   "devDependencies": {
     "@types/jest": "^27.0.1",
